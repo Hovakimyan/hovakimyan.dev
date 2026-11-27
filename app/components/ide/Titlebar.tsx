@@ -4,8 +4,7 @@ import Icon from "@/app/components/Icon";
 import { useIde } from "./IdeContext";
 
 export default function Titlebar() {
-  const { activeFile, openBooking, openPalette, toggleSidebar, toggleTerminal } =
-    useIde();
+  const { activeFile, openPalette, toggleSidebar, toggleTerminal } = useIde();
 
   return (
     <div className="sh-titlebar" role="banner">
@@ -65,14 +64,6 @@ export default function Titlebar() {
           onClick={toggleTerminal}
         >
           <Icon name="terminal" size={14} />
-        </button>
-        <button
-          type="button"
-          className="sh-titlebar-schedule"
-          onClick={openBooking}
-        >
-          <Icon name="calendar" size={13} />
-          <span>Schedule</span>
         </button>
       </span>
     </div>

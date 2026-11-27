@@ -9,7 +9,7 @@ import { useIde } from "./IdeContext";
 
 /**
  * Calendly booking modal — opened via the IDE context (`openBooking()`),
- * which is wired to the Titlebar "Schedule" button and the contact.sh
+ * which is wired to the home CTA, the ⌘P palette and the contact.sh
  * runnable lines. Modal mounts at document.body via portal.
  */
 export default function BookingModal() {

@@ -336,25 +336,6 @@ body {
   border-color: var(--color-accent);
   color: var(--color-accent);
 }
-.sh-titlebar-schedule {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 6px 12px;
-  background: var(--color-accent);
-  color: var(--color-bg);
-  border: 0;
-  border-radius: 6px;
-  font-family: var(--font-mono);
-  font-size: 12px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background 220ms var(--ease), transform 220ms var(--ease);
-}
-.sh-titlebar-schedule:hover {
-  background: #0fa394;
-  transform: translateY(-1px);
-}
 .sh-titlebar-hamburger {
   display: none;
   width: 32px;
@@ -395,12 +376,6 @@ body {
   }
   .sh-titlebar-crumb .current {
     color: var(--color-ink);
-  }
-  .sh-titlebar-schedule span {
-    display: none;
-  }
-  .sh-titlebar-schedule {
-    padding: 6px 10px;
   }
 }
 
